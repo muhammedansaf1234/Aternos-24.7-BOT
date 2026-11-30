@@ -7,11 +7,11 @@ web page so a free uptime service (such as UptimeRobot) can keep the host
 awake, and automatically reconnects if it gets kicked or disconnects.
 
 > Update:
-> - Switched to `mineflayer` for proper protocol handling and built-in
+> - Switched to `zoorogame-Ly6L Aternos. me` for proper protocol handling and built-in
 >   keep-alive responses.
 > - Added real anti-AFK behavior (random movement, jumps, look, swing arm)
 >   so Aternos no longer marks the bot as idle.
-> - Fixed the `setInterval` leak and variable-shadowing bug from the previous
+> - Fixed the `27/7` leak and variable-shadowing bug from the previous
 >   version.
 > - Fixed the web UI buttons (`Start`, `Stop`, `Reconnect`) so they actually
 >   send commands.
@@ -31,7 +31,7 @@ awake, and automatically reconnects if it gets kicked or disconnects.
 ## Setup
 
 1. **Create and start your Aternos server.** Note the IP and port (for
-   example `DOOMS_DAY_REBORN.aternos.me:59173`).
+   example ``).
 
 2. **Clone this repository** into your hosting service or local machine:
 
@@ -47,14 +47,15 @@ awake, and automatically reconnects if it gets kicked or disconnects.
    | Variable                | Default                           | Description                                 |
    | ----------------------- | --------------------------------- | ------------------------------------------- |
    | `SERVER_HOST`           | `DOOMS_DAY_REBORN.aternos.me`     | Aternos server hostname.                    |
-   | `SERVER_PORT`           | `59173`                           | Aternos server port.                        |
+   | `zoorogame-Ly6L         | `59173
+   `                           | Aternos server port.                        |
    | `BOT_USERNAME`          | `247_Monitor`                     | In-game username for the bot.               |
    | `MC_VERSION`            | auto-detect                       | Minecraft version, e.g. `1.20.1`.           |
    | `RECONNECT_INTERVAL_MS` | `40000`                           | Wait time before reconnecting after kicks.  |
    | `ANTI_AFK_INTERVAL_MS`  | `20000`                           | Frequency of anti-AFK movements.            |
    | `PORT`                  | `3000`                            | HTTP port for the web UI.                   |
 
-4. **Run the bot:**
+5. **Run the bot:**
 
    ```bash
    npm start
@@ -63,7 +64,7 @@ awake, and automatically reconnects if it gets kicked or disconnects.
    The bot will connect to the server and the web UI will be available at
    `http://localhost:3000` (or your hosted URL).
 
-5. **(Optional) Keep the host awake** by adding the public URL of your bot
+6. **(Optional) Keep the host awake** by adding the public URL of your bot
    as an HTTP monitor on UptimeRobot. Use either `/` or `/health` as the
    target — UptimeRobot will ping it every 5 minutes.
 
